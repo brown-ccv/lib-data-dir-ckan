@@ -3,8 +3,6 @@ FROM ckan/ckan-base:2.11
 # Install any extensions needed by your CKAN instance
 # See Dockerfile.dev for more details and examples
 
-RUN pip3 install -e 'git+https://github.com/ckan/ckan/tree/master/ckanext/imageview#egg=ckanext-imageview'
-
 # Copy custom initialization scripts
 COPY --chown=ckan-sys:ckan-sys docker-entrypoint.d/* /docker-entrypoint.d/
 
