@@ -49,3 +49,12 @@ jobs:
             tags: |
                ghcr.io/${{ github.repository_owner }}/ckan:latest
       
+      -  name: PG build
+         uses: docker/build-push-action@v2
+         with:
+            context: ./postgresql
+            file: ./postgresql/Dockerfile
+            push: true
+            tags: |
+               ghcr.io/${{ github.repository_owner }}/postgres:latest
+      
